@@ -1,0 +1,9 @@
+{
+  "name": "postpilot-social-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight campaign planner for small-business social content.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
